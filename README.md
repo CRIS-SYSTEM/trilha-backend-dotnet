@@ -1,4 +1,4 @@
-# 🚀 Trilha de Estudos: Desenvolvimento Back-end (.NET & DevOps)
+# 📚 Trilha de Estudos: Desenvolvimento Back-end (.NET & DevOps)
 
 Repositório dedicado ao registro diário da minha evolução técnica, exercícios práticos, scripts de banco de dados e laboratórios de infraestrutura.
 
