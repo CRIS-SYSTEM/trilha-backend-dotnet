@@ -1,30 +1,52 @@
-# 🤖 Laboratório de Aplicações com IA — Antigravity
+# 🚀 Trilha de Estudos: Desenvolvimento Back-end (.NET & DevOps)
 
-Hub de aplicações web e experimentos desenvolvidos integralmente por meio de **engenharia de prompt na plataforma Antigravity**, explorando lógica de programação, fluxos de agentes e design de interfaces.
+Repositório dedicado ao registro diário da minha evolução técnica, exercícios práticos, scripts de banco de dados e laboratórios de infraestrutura.
 
-🌐 **Portal Principal (Vitrine Online):**(https://cris-system.github.io/projetos-IA-antigravity/)
+## 🎯 Objetivo
+Consolidar fundamentos sólidos em **Algoritmos**, **C# / .NET**, bancos de dados relacionais, arquitetura de APIs e ferramentas de DevOps (**Docker, Linux e CI/CD**) para construção de aplicações escaláveis.
 
----
+## 🛠️ Tecnologias & Ferramentas Estudadas
+- **Base & Linguagem:** Algoritmos, Lógica de Programação, C#, .NET, ASP.NET Core Web API, Entity Framework Core, WPF
+- **Banco de Dados:** MySQL, Modelagem UML, SQL (DDL, DML, Joins)
+- **Infraestrutura & DevOps:** Docker, Docker Compose, Linux (Terminal), Git, GitHub Actions
+- **Conceitos Complementares:** Cloud (Azure/AWS), Mensageria (RabbitMQ), Cache (Redis), Inglês Técnico
 
-## 🚀 Aplicações Web (Testar Online)
+## 📂 Estrutura do Repositório
 
-| Projeto | Descrição | Código-Fonte |
-| :--- | :--- | :--- |
-| **♻️ EcoRota** | Plataforma residencial para gestão e agendamento de coleta de lixo eletrônico | [Ver Pasta](./EcoRota) |
-| **📅 Calendário de Folgas** | Gerador interativo de escalas de trabalho (`AxB`, `12x36`) com exportação em PDF | [Ver Pasta](./Folgas) |
-| **✅ TaskFlow To-Do** | Gerenciador de tarefas e produtividade com fluxo de autenticação | [Ver Pasta](./to-do-app) |
+| Pasta | Conteúdo |
+| :--- | :--- |
+| `01-csharp-poo` | Exercícios de sintaxe, Orientação a Objetos, SOLID, LINQ e Lambda |
+| `02-banco-dados-mysql` | Scripts SQL, consultas avançadas (`JOINs`) e diagramas UML |
+| `03-aspnet-webapi` | Criação de APIs RESTful, integração com EF Core, DTOs e JWT |
+| `04-docker-linux` | Anotações de terminal Linux, `Dockerfile` e ambientes com `docker-compose` |
+| `05-cicd-github-actions` | Esteiras de automação de build e testes com GitHub Actions |
+| `06-cloud-mensageria` | Estudos de nuvem (Azure/AWS), cache (Redis) e filas (RabbitMQ) |
+| `07-projetos-wpf` | Revisão e melhorias de sistemas desktop com WPF, C# e MySQL |
+| `08-Algoritmos` | Exercícios de lógica de programação, algoritmos e estruturas de dados |
 
----
+## 📈 Roadmap de Progresso
 
-## 🧪 Experimentos & Agentes
+### Ciclo 1: Base Sólida
+- [ ] Lógica de Programação e Algoritmos
+- [ ] Revisão de C# e Programação Orientada a Objetos (Classes, Herança, Polimorfismo)
+- [ ] Interfaces, Tratamento de Exceções e LINQ
+- [ ] Modelagem UML e Queries Intermediárias/Avançadas no MySQL
+- [ ] Fluxo profissional com Git e GitHub (Commits padronizados e Branches)
 
-| Projeto | Descrição | Código-Fonte |
-| :--- | :--- | :--- |
-| **🧪 Test Assistant Code** | Experimentos de geração e validação de código assistido por IA | [Ver Código](./test-assistent-code) |
+### Ciclo 2: Back-end Web & Contêineres
+- [ ] Criação de Web APIs RESTful com ASP.NET Core
+- [ ] Persistência de dados com Entity Framework Core + MySQL
+- [ ] Fundamentos de Terminal Linux
+- [ ] Criação de contêineres e orquestração local com Docker e Docker Compose
 
----
+### Ciclo 3: Automação & Portfólio
+- [ ] Esteiras de Build e Testes automatizados com GitHub Actions
+- [ ] Noções de Cloud (Azure/AWS), Cache (Redis) e Mensageria (RabbitMQ)
+- [ ] Publicação dos projetos principais em repositórios dedicados
 
-## 🛠️ Tecnologias & Arquitetura
-- **Engenharia de Prompt & Agentes:** Antigravity (`.agent` / `.agents`)
-- **Desenvolvimento Web:** HTML5, CSS3, JavaScript (ES6+)
-- **Hospedagem:** GitHub Pages
+## 📌 Convenção de Commits Utilizada
+- `feat:` novos exercícios, scripts ou funcionalidades de treino
+- `docs:` anotações de estudo, diagramas UML ou atualizações no README
+- `chore:` organização de pastas, configurações e ambiente
+- `refactor:` melhoria na organização ou refatoração de código existente
+- `fix:` correção de bugs ou ajustes em configurações
