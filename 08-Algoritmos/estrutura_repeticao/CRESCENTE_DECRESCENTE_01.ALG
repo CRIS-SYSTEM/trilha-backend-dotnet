@@ -1,33 +1,25 @@
-Algoritmo "crescente_decrescente_01"
-
+Algoritmo "valor_produto_correcao"
 
 Var
-
-   x, y: real
-
+   produto1, produto2, genero : caractere
+   preco1, preco2 : real
+   idade, codigo : inteiro
 
 Inicio
+      produto1 <- "Computador"
+      produto2 <- "TV"
+      preco1 <- 2100
+      preco2 <- 1830
+      idade <- 30
+      codigo <- 5291
+      genero <- "F"
 
-   Escreval("Digite o valor do 1º número: ")
-   Leia(x)
-   Escreval("Digite o valor do 2º número: ")
-   Leia(y)
-
-   Enquanto (x <> y) faca
-
-      se x > y entao
-         Escreval("DECRESCENTE")
-      senao
-         Escreval("CRESCENTE")
-      fimse
-
-      Escreval("Digite o valor do 1º número: ")
-      Leia(x)
-      Escreval("Digite o valor do 2º número: ")
-      Leia(y)
-
-   Fimenquanto
-
-   Escreval("Os dígitos são iguais!")
+      escreval("Produtos:")
+      escreval("O produto ", produto1, " custa R$ ", preco1:5:2)
+      escreval("O produto ", produto2, " custa R$ ", preco2:5:2)
+      escreval()
+      escreval("Codigo = ", codigo)
+      escreval()
+      escreval("Dados da pessoa: genero ", genero, " e idade ", idade)
 
 Fimalgoritmo

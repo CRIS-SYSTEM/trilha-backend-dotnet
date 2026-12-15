@@ -1,10 +1,12 @@
 ﻿using System;
 
-public class Class1
+namespace MyCompiler
 {
-	public Class1()
-	{
-
-		Console.writeLine("Hello World");
-	}
+    class Program
+    {
+        public static void Main(string[] args)
+        {
+            Console.WriteLine("Hello Github!");
+        }
+    }
 }
