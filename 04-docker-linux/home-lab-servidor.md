@@ -15,3 +15,10 @@ Documentação da migração de um desktop antigo (Windows 10) para **Linux Mint
 - **Particionamento Manual:** Configuração da tabela de partições (/dev/sda) preservando iosgrub e definindo ponto de montagem raiz (/) em Ext4 com bootloader GRUB gravado diretamente no disco principal.
 - **Conectividade via USB Tethering:** Configuração de rede utilizando ancoragem USB via smartphone na ausência de cabo Ethernet.
 - **Gerenciamento de Pacotes:** Resolução de interrupção do dpkg com sudo dpkg --configure -a.
+
+## 🚀 Próximos Passos no Home Lab
+- [x] Instalar Linux Mint 22.3 XFCE (64-bit) e configurar rede
+- [x] Habilitar servidor remoto OpenSSH (porta 22)
+- [x] Instalar .NET SDK 8.0.134 no servidor Linux
+- [ ] Subir contêineres Docker (MySQL e Redis)
+- [ ] Publicar e testar Web APIs em C# / .NET em rede local
