@@ -13,3 +13,7 @@
 ## ⚙️ Ambiente de Desenvolvimento (.NET)
 - sudo apt install dotnet-sdk-8.0 -y — Instala o SDK do .NET 8 no Linux
 - dotnet --version — Valida a instalação (8.0.134)
+
+## 🎥 Captura & Conversão de Vídeo no Terminal Linux (18/12)
+- sudo apt install kazam ffmpeg -y — Instala gravador de tela leve e conversor multimídia
+- fmpeg -i v.mp4 -c:v libx264 -pix_fmt yuv420p -movflags +faststart video_linkedin.mp4 — Converte gravação yuv444p para o padrão universal yuv420p compatível com dispositivos móveis e web
