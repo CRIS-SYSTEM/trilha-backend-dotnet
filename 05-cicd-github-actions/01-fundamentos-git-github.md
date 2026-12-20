@@ -13,3 +13,10 @@ Anotações práticas do curso introdutório de **Git e GitHub** aplicado ao flu
 - git --version — Valida a instalação e a versão ativa do Git no sistema.
 - git config --global user.name "CRIS-SYSTEM" — Define o nome do autor registrado nos commits.
 - git config --global user.email "seu-email@exemplo.com" — Vincula os commits locais à conta do GitHub.
+
+## 3. Criando um Repositório Local e os 3 Estados do Git
+- git init — Inicializa um novo repositório Git local (criando o diretório oculto .git que gerencia todo o histórico).
+- **Os 3 Estados dos Arquivos:**
+  1. **Working Directory (Diretório de Trabalho):** Arquivos modificados localmente ainda não rastreados ou não preparados.
+  2. **Staging Area (Área de Preparação):** Arquivos selecionados para compor o próximo pacote de alteração (git add).
+  3. **Local Repository (Repositório Local):** Histórico permanente salvo após a confirmação (git commit).
