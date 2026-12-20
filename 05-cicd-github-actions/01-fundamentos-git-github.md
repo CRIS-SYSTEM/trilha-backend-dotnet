@@ -20,3 +20,9 @@ Anotações práticas do curso introdutório de **Git e GitHub** aplicado ao flu
   1. **Working Directory (Diretório de Trabalho):** Arquivos modificados localmente ainda não rastreados ou não preparados.
   2. **Staging Area (Área de Preparação):** Arquivos selecionados para compor o próximo pacote de alteração (git add).
   3. **Local Repository (Repositório Local):** Histórico permanente salvo após a confirmação (git commit).
+
+## 4. Comandos Iniciais do Fluxo Diário
+- git status — Exibe o estado atual dos arquivos (não rastreados, modificados ou prontos na *Staging Area*).
+- git add <arquivo> — Adiciona um arquivo específico à área de preparação.
+- git add . — Adiciona todas as alterações pendentes do diretório atual à *Staging Area*.
+- git commit -m "mensagem descritiva" — Grava um snapshot das alterações no histórico local com um identificador único (hash SHA-1).
